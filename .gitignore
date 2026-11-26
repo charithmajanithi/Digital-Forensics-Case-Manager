@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+forensics_cases.db
+*.db
+sample_evidence.txt
+.env
